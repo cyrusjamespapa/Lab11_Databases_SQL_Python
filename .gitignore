@@ -1,0 +1,9 @@
+@"
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+.env
+"@ | Out-File -FilePath .gitignore -Encoding utf8
